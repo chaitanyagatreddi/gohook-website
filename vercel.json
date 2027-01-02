@@ -1,0 +1,6 @@
+{
+  "rewrites": [
+    { "source": "/blog", "destination": "https://gohook-blog.vercel.app/" },
+    { "source": "/blog/:path*", "destination": "https://gohook-blog.vercel.app/:path*" }
+  ]
+}
