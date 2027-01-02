@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
 Sitemap: https://gohook.dev/sitemap.xml
+Sitemap: https://gohook.dev/blog/sitemap-index.xml
